@@ -1,0 +1,12 @@
+{
+  "name": "tshirt-designer-local",
+  "connection": {
+    "connectionString": "mongodb://localhost:27017/tshirt_designer",
+    "options": {
+      "retryWrites": true,
+      "w": "majority"
+    }
+  },
+  "usage": "Open MongoDB Compass -> New Connection -> paste connection.connectionString into the URI field -> Connect. If you need auth or a different host/port, edit the connectionString accordingly.",
+  "notes": "This file is a convenience JSON you can keep with the project; Compass primarily expects a connection string."
+}
